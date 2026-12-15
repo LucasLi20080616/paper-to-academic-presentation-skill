@@ -1,0 +1,36 @@
+{
+  "width": 13.333,
+  "height": 7.5,
+  "note": "16:9 幻灯片模板样式；字号/配色/页脚规则在此集中定义，生成时被 build_deck.py 读取。所有字号为最小可读值，生成时只可调大不可调小。",
+  "fonts": {
+    "heading": "Arial",
+    "body": "Arial",
+    "title_size": 28,
+    "section_size": 32,
+    "claim_size": 20,
+    "body_size": 18,
+    "subtitle_size": 20,
+    "ref_size": 13
+  },
+  "colors": {
+    "title": "#1F3864",
+    "accent": "#2E74B5",
+    "body": "#333333",
+    "muted": "#666666"
+  },
+  "footer": {
+    "left_text": "Academic Presentation",
+    "right_text": "{page} / {total}",
+    "size": 10,
+    "color": "#888888"
+  },
+  "layout_rules": {
+    "single_title_max_chars": 12,
+    "single_title_max_words": 8,
+    "single_bullet_max_chars": 18,
+    "single_bullet_max_words": 12,
+    "max_bullets_per_slide": 5,
+    "wrap_long_text": true,
+    "never_autoshrink": true
+  }
+}
